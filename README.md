@@ -46,4 +46,4 @@ Want something like this for your server or project? I build custom ones on comm
 
 ---
 
-Made by **Stefano Patti** · Character art and animation by the team's 3D artist · Commissions open: [pattideveloping.web.app](https://pattideveloping.web.app)
+Made by **Pattone** · Character art and animation by the team's 3D artist · Commissions open: [pattideveloping.web.app](https://pattideveloping.web.app)
