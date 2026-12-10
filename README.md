@@ -1,3 +1,14 @@
+<!-- pattone:header -->
+<p align="center"><img src="images/preview.png" alt="Rise of the Ashborn" width="100%"/></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Unreal_Engine-5-0E1128?style=flat-square&logo=unrealengine&logoColor=white" alt="Unreal Engine 5"/>
+  <img src="https://img.shields.io/badge/C++-gameplay-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ gameplay"/>
+  <img src="https://img.shields.io/badge/look-cel_shading-2b2b2b?style=flat-square" alt="look cel shading"/>
+  <img src="https://img.shields.io/badge/source-private-3a3e47?style=flat-square" alt="source private"/>
+</p>
+<!-- /pattone:header -->
+
 # 🔥 Rise of the Ashborn
 
 A third-person **soulslike action RPG** in **Unreal Engine 5**, with a full **cel-shaded** look done in post process. The world is ruled by monsters; the last survivor of a burned village on the Isle of Valmora sets out to avenge his people.
@@ -6,7 +17,7 @@ I write the gameplay code in **C++** (93 files in the game module, plus combat a
 
 ![Character turnaround](images/character-turnaround.jpg)
 
-## Systems in the game
+## ⚔️ Systems in the game
 
 | System | Details |
 |---|---|
@@ -27,7 +38,7 @@ I write the gameplay code in **C++** (93 files in the game module, plus combat a
 
 Enemy AI uses **StateTree + EQS**. Player turning works like Elden Ring: free camera without lock-on, strafing with it.
 
-## Cel shading
+## 🎨 Cel shading
 
 Two-tone light and shadow with a shadow tint per mesh group, real cast shadows and an outline on characters, all in a post-process material. Eyes and highlights follow the main light through a Material Parameter Collection.
 
@@ -35,15 +46,22 @@ Two-tone light and shadow with a shadow tint per mesh group, real cast shadows a
 
 ![Faces](images/character-faces.jpg)
 
-## Tech
+## 🧰 Tech
 
 Unreal Engine 5 · C++ · Blueprints · Enhanced Input · StateTree + EQS · Niagara · post-process materials
 
-## Source code
+## 🔒 Source code
 
-The source code is private. This page shows what the project does.
-Want something like this for your server or project? I build custom ones on commission: [pattideveloping.web.app](https://pattideveloping.web.app)
+> [!NOTE]
+> The source code is private: this page shows what the project does.
+> Want something like this for your server or project? I build custom ones on commission: [pattideveloping.web.app](https://pattideveloping.web.app)
 
+<!-- pattone:footer -->
 ---
 
-Made by **Pattone** · Character art and animation by the team's 3D artist · Commissions open: [pattideveloping.web.app](https://pattideveloping.web.app)
+<p align="center">
+  <a href="https://pattideveloping.web.app"><img src="https://img.shields.io/badge/Commissions-open-f26b1d?style=for-the-badge" alt="Commissions open"/></a>
+  <a href="https://www.fiverr.com/pattonee"><img src="https://img.shields.io/badge/Fiverr-pattonee-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/></a>
+  <a href="https://github.com/Pattonee"><img src="https://img.shields.io/badge/More_projects-Pattonee-2b2b2b?style=for-the-badge&logo=github&logoColor=white" alt="More projects"/></a>
+  <br/><sub>Made by <b>Pattone</b></sub>
+</p>
